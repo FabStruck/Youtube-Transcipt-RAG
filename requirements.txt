@@ -13,3 +13,4 @@ python-dotenv
 tiktoken
 pydantic
 requests
+langchain-huggingface
